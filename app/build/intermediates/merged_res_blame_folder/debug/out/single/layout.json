@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.finalyear.kyatzeroui.app-mergeDebugResources-35:/layout/activity_main.xml",
+        "source": "com.finalyear.kyatzeroui.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/morganbhone/.gradle/daemon/8.2/com.finalyear.kyatzeroui.app-mergeDebugResources-35:/layout/activity_main.xml",
+        "source": "/Users/morganbhone/.gradle/daemon/8.2/com.finalyear.kyatzeroui.app-main-38:/layout/activity_main.xml"
+    }
+]

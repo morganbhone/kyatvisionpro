@@ -1,0 +1,31 @@
+R_DEF: Internal format may change without notice
+local
+color accent_gold
+color header_white
+color instruction_overlay
+color scan_frame_border
+color status_blue
+color title_black
+color waveform_inactive
+drawable bg_instruction_bar
+drawable bg_scan_frame
+drawable bg_status_badge
+drawable ic_camera_gold
+drawable ic_eye
+drawable ic_settings
+id headerBar
+id instructionText
+id preview
+id scanOverlay
+id settingsIcon
+id statusBadge
+id statusText
+id waveform
+layout activity_main
+string app_name
+string app_title
+string instruction_hold
+string status_result_format
+string status_scanning
+style Theme.KyatZeroUi
+style Theme.KyatZeroUi.FullScreen

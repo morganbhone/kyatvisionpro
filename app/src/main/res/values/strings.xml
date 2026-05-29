@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Kyat Vision Pro</string>
+    <string name="app_title">Kyat Vision Pro</string>
+    <string name="status_scanning">ခွဲခြားနေပါသည်</string>
+    <string name="instruction_hold">Hold the banknote steady in the center.</string>
+    <string name="status_result_format">%1$s Kyat · %2$d%%</string>
+</resources>

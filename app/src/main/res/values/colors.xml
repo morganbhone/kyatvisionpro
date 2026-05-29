@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="header_white">#FFFFFF</color>
+    <color name="title_black">#111111</color>
+    <color name="status_blue">#0D1B3E</color>
+    <color name="accent_gold">#F5C518</color>
+    <color name="instruction_overlay">#99000000</color>
+    <color name="scan_frame_border">#66FFFFFF</color>
+    <color name="waveform_inactive">#33F5C518</color>
+</resources>

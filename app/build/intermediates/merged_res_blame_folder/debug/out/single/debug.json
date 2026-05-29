@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.finalyear.kyatzeroui.app-merged_res-36:/layout_activity_main.xml.flat",
+        "source": "com.finalyear.kyatzeroui.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.finalyear.kyatzeroui.app-merged_res-36:/drawable_bg_scan_frame.xml.flat",
+        "source": "com.finalyear.kyatzeroui.app-main-38:/drawable/bg_scan_frame.xml"
+    },
+    {
+        "merged": "com.finalyear.kyatzeroui.app-merged_res-36:/drawable_bg_status_badge.xml.flat",
+        "source": "com.finalyear.kyatzeroui.app-main-38:/drawable/bg_status_badge.xml"
+    },
+    {
+        "merged": "/Users/morganbhone/.gradle/daemon/8.2/com.finalyear.kyatzeroui.app-merged_res-36:/layout_activity_main.xml.flat",
+        "source": "/Users/morganbhone/.gradle/daemon/8.2/com.finalyear.kyatzeroui.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.finalyear.kyatzeroui.app-merged_res-36:/drawable_ic_eye.xml.flat",
+        "source": "com.finalyear.kyatzeroui.app-main-38:/drawable/ic_eye.xml"
+    },
+    {
+        "merged": "com.finalyear.kyatzeroui.app-merged_res-36:/drawable_ic_camera_gold.xml.flat",
+        "source": "com.finalyear.kyatzeroui.app-main-38:/drawable/ic_camera_gold.xml"
+    },
+    {
+        "merged": "com.finalyear.kyatzeroui.app-merged_res-36:/drawable_bg_instruction_bar.xml.flat",
+        "source": "com.finalyear.kyatzeroui.app-main-38:/drawable/bg_instruction_bar.xml"
+    },
+    {
+        "merged": "com.finalyear.kyatzeroui.app-merged_res-36:/drawable_ic_settings.xml.flat",
+        "source": "com.finalyear.kyatzeroui.app-main-38:/drawable/ic_settings.xml"
+    }
+]
